@@ -1,1 +1,1 @@
-Welcome to the phpmongodb wiki!
+![](http://phpmongodb.org/wp-content/uploads/2014/03/home.png)
