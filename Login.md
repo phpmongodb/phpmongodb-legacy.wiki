@@ -1,1 +1,1 @@
-![Login Page](http://phpmongodb.org/wp-content/uploads/2014/03/login1.png)
+![Login Page](https://raw.githubusercontent.com/phpmongodb/images/master/admin-uis-PHPmongoDB-login.png)
