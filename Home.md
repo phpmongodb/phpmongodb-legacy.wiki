@@ -1,1 +1,1 @@
-![](http://phpmongodb.org/wp-content/uploads/2014/03/home.png)
+![PHPmongoDB](https://raw.githubusercontent.com/phpmongodb/images/master/admin-ui-PHPmongoDB-home.jpg)
