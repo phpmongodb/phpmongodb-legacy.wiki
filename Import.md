@@ -1,1 +1,1 @@
-![Import](http://phpmongodb.org/wp-content/uploads/2014/03/import.png)
+Import![phpmongodb import](https://raw.githubusercontent.com/phpmongodb/images/master/admin-ui-phpmongodb-import.png)
